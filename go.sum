@@ -2,12 +2,14 @@ github.com/golang/protobuf v1.5.4 h1:i7eJL8qZTpSEXOPTxNKhASYpMn+8e5Q6AdndVa1dWek
 github.com/golang/protobuf v1.5.4/go.mod h1:lnTiLA8Wa4RWRcIUkrtSVa5nRhsEGBg48fD6rSs7xps=
 github.com/google/go-cmp v0.7.0 h1:wk8382ETsv4JYUZwIsn6YpYiWiBsYLSJiTsyBybVuN8=
 github.com/google/go-cmp v0.7.0/go.mod h1:pXiqmnSA92OHEEa9HXL2W4E7lf9JzCmGVUdgjX3N/iU=
-github.com/nox-hq/nox v1.70.0 h1:5B02w281/PBjQO6jIw6y/K5Z5u2F+WhXZxd0YtCvvps=
-github.com/nox-hq/nox v1.70.0/go.mod h1:QuTod3Lawsr5deGYs9nlr+S4o86Dh8qwqr0jQijjpW0=
+github.com/nox-hq/nox v1.71.0 h1:YXDj+IRa3lhhTLNEw4l3c6Mo9iZ+MNx1heDF68cvVDg=
+github.com/nox-hq/nox v1.71.0/go.mod h1:kfWGv9XLWp7Wy+N7eK4I2cin4RfGgOjEP3xCp8NjTg4=
 github.com/nox-hq/nox-core v0.18.0 h1:cfeqpTz6BA936yWhul0NDKLxlYL1FH+VHGnLwdzTqfk=
 github.com/nox-hq/nox-core v0.18.0/go.mod h1:MQ6xDjQeSts2TGYEqGu3nzshk1mDlj/cAGT1I1KI8Ao=
 github.com/pelletier/go-toml/v2 v2.4.3 h1:GTRvJQutkOSftxIFD5xw9aepkYNuPWmVJpffdDPYVpY=
 github.com/pelletier/go-toml/v2 v2.4.3/go.mod h1:2gIqNv+qfxSVS7cM2xJQKtLSTLUE9V8t9Stt+h56mCY=
+github.com/tetratelabs/wazero v1.12.0 h1:DuWcpNu/FzgEXgGBDp8J1Spc+CWOvvtvVyjKlaZopYU=
+github.com/tetratelabs/wazero v1.12.0/go.mod h1:LvKtzl2RqO4gyF27BiXU+nKAjcV8f38U+kP/q2vgxh0=
 golang.org/x/net v0.64.0 h1:53ifrhEzp+ONK30skBCpjs0ucZyn/eIpWUhqQQjrFNM=
 golang.org/x/net v0.64.0/go.mod h1:gOcQcV4PHo2QhD63hJ2d6hB5KrznRWNqYXmFsfIVSWc=
 golang.org/x/sync v0.25.0 h1:dJnifr0nMV8/SBnBvdo4eSGGnrc3O4FFx6IqvtLcmRs=
