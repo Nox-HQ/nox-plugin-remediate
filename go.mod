@@ -3,12 +3,12 @@ module github.com/nox-hq/nox-plugin-remediate
 go 1.27.5
 
 require (
-	github.com/nox-hq/nox v1.71.0
+	github.com/nox-hq/nox v1.72.1
 	gopkg.in/yaml.v3 v3.0.1
 )
 
 require (
-	github.com/nox-hq/nox-core v0.18.0 // indirect
+	github.com/nox-hq/nox-core v0.18.1 // indirect
 	github.com/pelletier/go-toml/v2 v2.4.3 // indirect
 	github.com/tetratelabs/wazero v1.12.0 // indirect
 	golang.org/x/net v0.64.0 // indirect
