@@ -3,7 +3,7 @@ module github.com/nox-hq/nox-plugin-remediate
 go 1.27.5
 
 require (
-	github.com/nox-hq/nox v1.72.1
+	github.com/nox-hq/nox v1.75.2
 	gopkg.in/yaml.v3 v3.0.1
 )
 
