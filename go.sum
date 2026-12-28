@@ -2,8 +2,8 @@ github.com/golang/protobuf v1.5.4 h1:i7eJL8qZTpSEXOPTxNKhASYpMn+8e5Q6AdndVa1dWek
 github.com/golang/protobuf v1.5.4/go.mod h1:lnTiLA8Wa4RWRcIUkrtSVa5nRhsEGBg48fD6rSs7xps=
 github.com/google/go-cmp v0.7.0 h1:wk8382ETsv4JYUZwIsn6YpYiWiBsYLSJiTsyBybVuN8=
 github.com/google/go-cmp v0.7.0/go.mod h1:pXiqmnSA92OHEEa9HXL2W4E7lf9JzCmGVUdgjX3N/iU=
-github.com/nox-hq/nox v1.72.1 h1:H+XG7L3Q2chIHCwXN4aERG35sKGCo1m2wQCyjO58JFY=
-github.com/nox-hq/nox v1.72.1/go.mod h1:CFCfRagTXXyIuug9hXJBVTYSPwkxRcXSWihPt/zX3uY=
+github.com/nox-hq/nox v1.75.2 h1:yobU4Qk+ZCTDsppdtha8qKWbjPoSJ8fdET0BN+lbGmg=
+github.com/nox-hq/nox v1.75.2/go.mod h1:CFCfRagTXXyIuug9hXJBVTYSPwkxRcXSWihPt/zX3uY=
 github.com/nox-hq/nox-core v0.18.1 h1:F+b2tvMeHPjkaR8IrSIOfRkQxD1eV4ouTgUKaP2IoTA=
 github.com/nox-hq/nox-core v0.18.1/go.mod h1:CBbpkn3doZ+rGYX8/UKXrvK7gSOLUipJ9/Z29YHdbHU=
 github.com/pelletier/go-toml/v2 v2.4.3 h1:GTRvJQutkOSftxIFD5xw9aepkYNuPWmVJpffdDPYVpY=
